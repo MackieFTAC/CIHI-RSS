@@ -3,7 +3,13 @@
     <title>CIHI Data Tables RSS Feed</title>
     <link>https://www.cihi.ca/en/access-data-and-reports/data-tables</link>
     <description>Updates on new data tables published by CIHI.</description>
-    <lastBuildDate>Fri, 20 Nov 2026 04:58:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 06:04:22 GMT</lastBuildDate>
+    <item>
+      <title>Wait Times for Priority Procedures in Canada, 2008 to 2025 — Data Tables</title>
+      <link>https://www.cihi.ca/sites/default/files/document/wait-times-priority-province-canada-2008-2025-data-tables-en.xlsx</link>
+      <description>This indicator provides wait times and volumes for priority procedures between 2008 and 2025. Wait times and volumes are provided at national, provincial and regional levels for 2 procedures: hip replacement and knee replacement.</description>
+      <pubDate>Thu, 26 Nov 2026 18:42:53 GMT</pubDate>
+    </item>
     <item>
       <title>Prescribed Drug Spending in the Pharmaceutical Data Tool</title>
       <link>https://www.cihi.ca/sites/default/files/document/prescribed-drug-spending-pharm-data-tool-data-tables-en.xlsx</link>
@@ -296,12 +302,6 @@
       <title>Treatment of End-Stage Organ Failure in Canada, Canadian Organ Replacement Register, 2015 to 2024: Dialysis and Pre-emptive Kidney Transplant — Data Tables</title>
       <link>https://www.cihi.ca/sites/default/files/document/dialysis-and-preemptive-kidney-transplant-2015-2024-data-tables-en.xlsx</link>
       <description>These data tables contain information about trends in dialysis and pre-emptive transplantation for end-stage kidney disease patients, including incidence, prevalence and survival.</description>
-      <pubDate>Thu, 18 Dec 2025 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Profile of Clients in Home Care, 2024–2025</title>
-      <link>https://www.cihi.ca/sites/default/files/document/home-care-quickstats-2024-2025-data-tables-en.xlsx</link>
-      <description>HCRS Quick Stats provide a profile of clients in home care in 2024-2025</description>
       <pubDate>Thu, 18 Dec 2025 14:00:00 GMT</pubDate>
     </item>
   </channel>
