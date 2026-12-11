@@ -3,7 +3,19 @@
     <title>CIHI Data Tables RSS Feed</title>
     <link>https://www.cihi.ca/en/access-data-and-reports/data-tables</link>
     <description>Updates on new data tables published by CIHI.</description>
-    <lastBuildDate>Thu, 26 Nov 2026 06:04:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:55:29 GMT</lastBuildDate>
+    <item>
+      <title>Health Workforce in Canada, 2025 — Quick Stats</title>
+      <link>https://www.cihi.ca/sites/default/files/document/health-workforce-quickstats-2025-data-tables-en.xlsx</link>
+      <description>Health Workforce in Canada, 2025 — Quick Stats contains data on the supply, workforce, inflow/outflow and provincial and territorial trends of Canada’s health workforce in the Quick Stats tool.</description>
+      <pubDate>Fri, 11 Dec 2026 21:59:42 GMT</pubDate>
+    </item>
+    <item>
+      <title>Health Care Provider Supply per Population, 2016 to 2025 — Data Tables</title>
+      <link>https://www.cihi.ca/sites/default/files/document/health-care-provider-supply-per-population-2025-data-tables-en.xlsx</link>
+      <description>This workbook presents health care provider supply per population for 20 groups of health professionals across Canada’s provinces and territories from 2016 to 2025.</description>
+      <pubDate>Fri, 11 Dec 2026 21:53:14 GMT</pubDate>
+    </item>
     <item>
       <title>Wait Times for Priority Procedures in Canada, 2008 to 2025 — Data Tables</title>
       <link>https://www.cihi.ca/sites/default/files/document/wait-times-priority-province-canada-2008-2025-data-tables-en.xlsx</link>
@@ -291,18 +303,6 @@
       <link>https://www.cihi.ca/sites/default/files/document/pediatric-organ-donation-transplant-2015-2024-supplementary-data-tables-en.xlsx</link>
       <description>These data tables examine trends in organ donation and transplantation in pediatric patients (age &lt;18 years) in Canada.</description>
       <pubDate>Thu, 18 Dec 2025 16:41:43 GMT</pubDate>
-    </item>
-    <item>
-      <title>Canadian Organ Donation and Transplantation Data System (CanODT) Historical ODT Volumes, 1981 to 2024 — Data Tables</title>
-      <link>https://www.cihi.ca/sites/default/files/document/historical-odt-volumes-1981-2024-data-tables-en.xlsx</link>
-      <description>These data tables examine trends in organ donation and transplantation volumes from 1981 to 2024 (where available).</description>
-      <pubDate>Thu, 18 Dec 2025 16:35:12 GMT</pubDate>
-    </item>
-    <item>
-      <title>Treatment of End-Stage Organ Failure in Canada, Canadian Organ Replacement Register, 2015 to 2024: Dialysis and Pre-emptive Kidney Transplant — Data Tables</title>
-      <link>https://www.cihi.ca/sites/default/files/document/dialysis-and-preemptive-kidney-transplant-2015-2024-data-tables-en.xlsx</link>
-      <description>These data tables contain information about trends in dialysis and pre-emptive transplantation for end-stage kidney disease patients, including incidence, prevalence and survival.</description>
-      <pubDate>Thu, 18 Dec 2025 14:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
