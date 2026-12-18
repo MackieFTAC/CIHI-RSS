@@ -3,7 +3,43 @@
     <title>CIHI Data Tables RSS Feed</title>
     <link>https://www.cihi.ca/en/access-data-and-reports/data-tables</link>
     <description>Updates on new data tables published by CIHI.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 12:55:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:19:21 GMT</lastBuildDate>
+    <item>
+      <title>Canadian Organ Donation and Transplantation Data System (CanODT) Historical ODT Volumes, 1981 to 2025 — Data Tables</title>
+      <link>https://www.cihi.ca/sites/default/files/document/historical-odt-volumes-1981-2025-data-tables-en.xlsx</link>
+      <description>These data tables examine trends in organ donation and transplantation volumes from 1981 to 2025 (where available).</description>
+      <pubDate>Thu, 17 Dec 2026 14:10:55 GMT</pubDate>
+    </item>
+    <item>
+      <title>Deceased Donation, Living Donation and Transplantation in Canada: Summary Volumes — Data Tables</title>
+      <link>https://www.cihi.ca/sites/default/files/document/deceased-and-living-donation-transplantation-canada-2025-data-tables-en.xlsx</link>
+      <description>These tables show a set of national and provincial summary volumes for deceased donation, living donation, transplantation and the transplant wait-list.</description>
+      <pubDate>Thu, 17 Dec 2026 14:06:36 GMT</pubDate>
+    </item>
+    <item>
+      <title>Pediatric Organ Donation and Transplantation, 2016 to 2025 — Supplementary Data Tables</title>
+      <link>https://www.cihi.ca/sites/default/files/document/pediatric-organ-donation-transplant-2016-2025-supplementary-data-tables-en.xlsx</link>
+      <description>These data tables examine trends in organ donation and transplantation in pediatric patients (age &lt;18 years) in Canada.</description>
+      <pubDate>Thu, 17 Dec 2026 14:04:19 GMT</pubDate>
+    </item>
+    <item>
+      <title>Prevalent End-Stage Kidney Disease Treatment in Canada, 2016 to 2025 — Data Tables</title>
+      <link>https://www.cihi.ca/sites/default/files/document/prevalent-eskd-treatment-in-canada-2016-to-2025-data-tables-en.xlsx</link>
+      <description>These data tables contain information about prevalent trends in dialysis and transplantation for end-stage kidney disease patients.</description>
+      <pubDate>Thu, 17 Dec 2026 14:01:29 GMT</pubDate>
+    </item>
+    <item>
+      <title>Adult Organ Donation and Transplantation, 2016 to 2025 — Supplementary Data Tables</title>
+      <link>https://www.cihi.ca/sites/default/files/document/adult-organ-donation-transplant-2016-2025-supplementary-data-tables-en.xlsx</link>
+      <description>These data tables examine trends in organ donation and transplantation in adult patients (age 18+ years) in Canada.</description>
+      <pubDate>Thu, 17 Dec 2026 14:01:28 GMT</pubDate>
+    </item>
+    <item>
+      <title>Incident End-Stage Kidney Disease Treatment in Canada, 2016 to 2025 — Data tables</title>
+      <link>https://www.cihi.ca/sites/default/files/document/incident-eskd-treatment-in-canada-2016-to-2025-data-tables-en.xlsx</link>
+      <description>These data tables contain information about incident trends in dialysis and pre-emptive transplantation for end-stage kidney disease patients.</description>
+      <pubDate>Thu, 17 Dec 2026 13:57:43 GMT</pubDate>
+    </item>
     <item>
       <title>Health Workforce in Canada, 2025 — Quick Stats</title>
       <link>https://www.cihi.ca/sites/default/files/document/health-workforce-quickstats-2025-data-tables-en.xlsx</link>
@@ -267,42 +303,6 @@
       <link>https://www.cihi.ca/sites/default/files/document/hospital-childbirth-1995-2024-supplementary-data-tables-en.xlsx</link>
       <description>​These data tables contain information on hospitalization volumes, lengths of stay and standardized rates. Tables also include childbirth indicators by place of residence.</description>
       <pubDate>Thu, 19 Feb 2026 14:20:09 GMT</pubDate>
-    </item>
-    <item>
-      <title>NACRS Emergency Department Visits and Lengths of Stay by Province/Territory, 2025–2026  (Q1 to Q2) — Provisional Data</title>
-      <link>https://www.cihi.ca/sites/default/files/document/emergency-department-visits-apr-sep-2025-provisional-data-tables-en.xlsx</link>
-      <description>Release of 2025–2026 provisional information on emergency department (ED) visits and lengths of stay by province and territory, based on data submitted to the National Ambulatory Care Reporting System (NACRS).</description>
-      <pubDate>Thu, 19 Feb 2026 13:39:34 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hip and Knee Replacements in Canada: CJRR Data Tables, 2022–2023 and 2023–2024</title>
-      <link>https://www.cihi.ca/sites/default/files/document/hip-knee-replacements-in-canada-cjrr-data-tables-2022-2024-en.pdf</link>
-      <description>These Canadian Joint Replacement Registry data tables provide statistics on hip and knee replacements done in Canada in fiscal years 2022–2023 and 2023–2024</description>
-      <pubDate>Tue, 27 Jan 2026 14:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Hip and Knee Replacements in Canada: CJRR 2018-2019 Quick Stats</title>
-      <link>https://www.cihi.ca/sites/default/files/document/cjrr-hip-knee-quickstats-2018-2019-data-tables-en.xlsx</link>
-      <description>Find the latest statistics on hip and knee replacement surgeries performed in Canada, based on national hospitalization and day surgery data sources (patients age 18 and older).</description>
-      <pubDate>Thu, 22 Jan 2026 21:42:32 GMT</pubDate>
-    </item>
-    <item>
-      <title>Deceased Donation, Living Donation and Transplantation in Canada: Summary Volumes — Data Tables</title>
-      <link>https://www.cihi.ca/sites/default/files/document/deceased-and-living-donation-transplantation-canada-2024-data-tables-en.xlsx</link>
-      <description>These tables show a set of national and provincial summary volumes for deceased donation, living donation, transplantation and the transplant wait-list.</description>
-      <pubDate>Thu, 18 Dec 2025 17:06:24 GMT</pubDate>
-    </item>
-    <item>
-      <title>Adult Organ Donation and Transplantation, 2015 to 2024 — Supplementary Data Tables</title>
-      <link>https://www.cihi.ca/sites/default/files/document/adult-organ-donation-transplant-2015-2024-supplementary-data-tables-en.xlsx</link>
-      <description>These data tables examine trends in organ donation and transplantation in adult patients (age 18+ years) in Canada.</description>
-      <pubDate>Thu, 18 Dec 2025 16:46:35 GMT</pubDate>
-    </item>
-    <item>
-      <title>Pediatric Organ Donation and Transplantation, 2015 to 2024 — Supplementary Data Tables</title>
-      <link>https://www.cihi.ca/sites/default/files/document/pediatric-organ-donation-transplant-2015-2024-supplementary-data-tables-en.xlsx</link>
-      <description>These data tables examine trends in organ donation and transplantation in pediatric patients (age &lt;18 years) in Canada.</description>
-      <pubDate>Thu, 18 Dec 2025 16:41:43 GMT</pubDate>
     </item>
   </channel>
 </rss>
